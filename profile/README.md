@@ -40,6 +40,7 @@ Order review needs a matching session and detection. Features vary by plan and s
 |---|---|
 | [FCaptcha](https://github.com/WebDecoy/FCaptcha) | Self-hosted CAPTCHA for detecting browser automation, including AI agents. Inspect the code, try the demo, and run your own verifier. |
 | [Node SDK](https://github.com/WebDecoy/node) | Bot-detection middleware, runnable integration examples and application response controls. |
+| [Open Bot Ontology](https://github.com/WebDecoy/open-bot-ontology) | Look up who operates a web crawler or AI agent, what triggers its requests, and how to verify it. Available as OWL 2 DL and JSON. |
 | [WordPress plugin](https://github.com/WebDecoy/wordpress-plugin) | Local WordPress and WooCommerce detection and protection, with an optional WebDecoy Cloud connection. |
 | [GEOMCP](https://github.com/WebDecoy/geomcp) | GEO and SEO audits from an MCP client, with evidence for findings and before/after verification. |
 
