@@ -43,8 +43,9 @@ Order review needs a matching session and detection. Features vary by plan and s
 | [Open Bot Ontology](https://github.com/WebDecoy/open-bot-ontology) | Look up who operates a web crawler or AI agent, what triggers its requests, and how to verify it. Available as OWL 2 DL and JSON. |
 | [WordPress plugin](https://github.com/WebDecoy/wordpress-plugin) | Local WordPress and WooCommerce detection and protection, with an optional WebDecoy Cloud connection. |
 | [GEOMCP](https://github.com/WebDecoy/geomcp) | GEO and SEO audits from an MCP client, with evidence for findings and before/after verification. |
+| [BotRange](https://github.com/WebDecoy/botrange) | See which bots get through your site's defenses. One command sends five automated visitors, from curl to automated Chrome, and reports what was allowed, challenged or blocked. Works with any vendor and can gate CI. |
 
-FCaptcha and GEOMCP are separate tools. You can use them independently of WebDecoy Cloud.
+FCaptcha, BotRange and GEOMCP are separate tools. You can use them independently of WebDecoy Cloud.
 
 ## See the evidence
 
